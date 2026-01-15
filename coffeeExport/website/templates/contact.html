@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - AMG Coffee Export</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Hero Section */
+    .contact-hero {
+      height: 50vh;
+      background-image: url('https://www.tomocacoffeeafrica.com/wp-content/uploads/2023/10/tomoca-baner-about-02.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    .contact-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      
+    }
+    .contact-hero h1 {
+      position: relative;
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      background-color: #121d23;
+      padding: 50px 0;
+      color: white;
+    }
+    .contact-form {
+      background-color: #1a2a33;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .contact-form input,
+    .contact-form textarea {
+      border-radius: 5px;
+      border: none;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+    .contact-form button {
+      border-radius: 50px;
+    }
+
+    /* Contact Info */
+    .contact-info h5 {
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+    .contact-info p {
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .contact-section .row {
+        flex-direction: column;
+        text-align: center;
+      }
+      .contact-info, .contact-form {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+        <div class="container">
+
+            <!-- Brand (Left) -->
+            <a class="navbar-brand fw-bold" href="#">CoffeeExport</a>
+
+            <!-- Center Menu -->
+            <div class="mx-auto">
+                <ul class="navbar-nav flex-row gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'products' %}">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Cart (Right) -->
+            <div>
+                <a href="{% url 'all_orders' %}" class="btn btn-outline-light">
+                    🛒 Cart
+                </a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+
+<!-- Hero Section -->
+<section class="contact-hero mb-5">
+  <h1>Contact Us</h1>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+  <div class="container">
+    <div class="row justify-content-center gap-4">
+
+      <!-- Contact Form -->
+      <div class="col-lg-6">
+        <div class="contact-form">
+          <h2 class="mb-4 text-center">Get in Touch</h2>
+          <form>
+            <input type="text" class="form-control" placeholder="Your Name" required>
+            <input type="email" class="form-control" placeholder="Your Email" required>
+            <input type="text" class="form-control" placeholder="Subject" required>
+            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-warning w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-4 contact-info">
+        <h5>Contact Information</h5>
+        <p><i class="bi bi-geo-alt-fill me-2"></i> Add: Addis Ababa, Ethiopia</p>
+        <p><i class="bi bi-telephone-fill me-2"></i> Phone: +251 911 234 567</p>
+        <p><i class="bi bi-envelope-fill me-2"></i> Email: info@amgcoffeeexport.com</p>
+        <p><i class="bi bi-globe me-2"></i> Website: www.amgcoffeeexport.com</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer-section text-white pt-5 pb-4" style="background: linear-gradient(135deg, #121d23, #1a2a33);">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Company Info -->
+      <div class="col-md-3 mb-4">
+        <h4 class="fw-bold mb-3">AMG Coffee Export</h4>
+        <p>
+          Delivering premium, fully roasted, and packed Ethiopian coffee worldwide. 
+          ISO 9001:2015 Certified Exporter.
+        </p>
+        <p class="small">Addis Ababa, Ethiopia</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="/" class="footer-link">Home</a></li>
+          <li><a href="{% url 'about' %}" class="footer-link">About</a></li>
+          <li><a href="{% url 'products' %}" class="footer-link">Products</a></li>
+          <li><a href="{% url 'contact' %}" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Coffee Culture / Info -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Our Coffee Culture</h5>
+        <p class="small">
+          Premium Ethiopian coffee with tradition, sustainability, and excellence in every cup.
+        </p>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Subscribe</h5>
+        <form>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <hr class="bg-secondary">
+
+    <!-- Social Icons -->
+    <div class="d-flex justify-content-center mb-3">
+      <a href="#" class="social-icon me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="social-icon me-3"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="social-icon me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center small">
+      &copy; 2026 AMG Coffee Export. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Orders</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>All Orders</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>User</th>
+            <th>Coffee</th>
+            <th>Destination</th>
+            <th>Quantity (kg)</th>
+            <th>Total Price</th>
+            <th>Order Date</th>
+            <th>Expected Delivery</th>
+            <th>Status</th>
+            <th>Payment</th>
+        </tr>
+        {% for order in orders %}
+        <tr>
+            <td>{{ order.order_id }}</td>
+            <td>{{ order.user.full_name }}</td>
+            <td>{{ order.coffee.coffee_name }}</td>
+            <td>{{ order.destination.country }}</td>
+            <td>{{ order.quantity_kg }}</td>
+            <td>{{ order.total_price }}</td>
+            <td>{{ order.order_date|date:"Y-m-d H:i" }}</td>
+            <td>{{ order.destination.estimated_delivery_days }} days</td>
+            <td>{{ order.order_status }}</td>
+            <td>{{ order.payment_status }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="10">No orders found.</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - AMG Coffee Export</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .about-hero {
+      height: 50vh;
+      background-image: url('https://www.tomocacoffeeafrica.com/wp-content/uploads/2023/10/tomoca-baner-about-02.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+.about-section h2 {
+    color: #ffc107; /* golden accent for headings */
+}
+
+.about-section p {
+    line-height: 1.6;
+}
+
+/* Responsive stacking */
+@media (max-width: 992px) {
+    .about-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text, .about-img {
+        max-width: 100%;
+    }
+}
+.pioneer-section h2 {
+    color: #ffc107; /* gold accent */
+}
+
+/* Text spacing */
+.pioneer-text p {
+    line-height: 1.6;
+}
+
+/* Responsive stacking */
+@media (max-width: 992px) {
+    .pioneer-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pioneer-text, .pioneer-img {
+        max-width: 100%;
+    }
+}
+.mission-vision-section h3 {
+    font-size: 1.8rem;
+}
+
+.mission-vision-section p {
+    line-height: 1.6;
+}
+
+/* Responsive stacking for smaller screens */
+@media (max-width: 992px) {
+    .mission-vision-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+        <div class="container">
+
+            <!-- Brand (Left) -->
+            <a class="navbar-brand fw-bold" href="#">CoffeeExport</a>
+
+            <!-- Center Menu -->
+            <div class="mx-auto">
+                <ul class="navbar-nav flex-row gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'products' %}">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Cart (Right) -->
+            <div>
+                <a href="{% url 'all_orders' %}" class="btn btn-outline-light">
+                    🛒 Cart
+                </a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+  <!-- About Hero Section -->
+  <section class="about-hero">
+    <h1 class="display-4 fw-bold">About Us</h1>
+  </section>
+
+  <!-- Optional About Content -->
+<section class="about-section py-5" style="background-color: #121d23; color: white;">
+  <div class="container d-flex flex-column flex-lg-row align-items-center gap-5">
+
+    <!-- Text Content -->
+    <div class="about-text w-100 w-lg-50">
+      <h2 class="fw-bold mb-3">About AMG Coffee Export</h2>
+      <p>
+        AMG Coffee Export is a leading coffee export company based in Addis Ababa, Ethiopia. We specialize in delivering 
+        premium, fully roasted, and carefully packed Ethiopian coffee to customers around the world.
+      </p>
+      <p>
+        Ethiopia is the birthplace of coffee, and our company honors this rich heritage by maintaining the highest quality standards 
+        throughout every stage of production. From sourcing beans from the finest coffee-growing regions—such as Yirgacheffe, Sidamo, 
+        Guji, Harrar, and Limu—to roasting, grinding, and packaging, every step is carefully managed to ensure an authentic and consistent coffee experience.
+      </p>
+      <p>
+        With over a decade of experience, AMG Coffee Export has built strong relationships with farmers, suppliers, and international partners. 
+        Our commitment to sustainability, fair trade practices, and excellence ensures that every cup of coffee reflects the tradition, culture, and flavor of Ethiopia.
+      </p>
+      <p>
+        We serve clients across Europe, the USA, Asia, and the Arab world, providing roasted and packed coffee that meets ISO 9001:2015 certification standards. 
+        Our dedicated team of experts works tirelessly to maintain quality, reliability, and customer satisfaction in every shipment.
+      </p>
+      <p>
+        At AMG Coffee Export, coffee is more than a product—it is a connection between cultures, communities, and people. 
+        Through every batch we export, we share Ethiopia’s legacy, craftsmanship, and passion with the world.
+      </p>
+    </div>
+
+    <!-- Image Content -->
+    <div class="about-img w-100 w-lg-50">
+      <img src="https://media.licdn.com/dms/image/v2/D4E22AQE6GcqU_4Iy3g/feedshare-shrink_800/B4EZnEOtSMHIAg-/0/1759933823496?e=2147483647&v=beta&t=CKu3bUamnyouo5MAIoGxGSfwaqjOw34EObvAt-ANhHk" 
+           alt="Coffee Export" class="img-fluid rounded shadow">
+    </div>
+
+  </div>
+</section>
+
+<section class="pioneer-section py-5" style="background-color: #121d23; color: white;">
+  <div class="container d-flex flex-column flex-lg-row align-items-center gap-5">
+
+    <!-- Image -->
+    <div class="pioneer-img w-100 w-lg-50">
+      <img src="https://www.tomocacoffeeafrica.com/wp-content/uploads/2023/10/Pioneer-of-Change-Kaldi-pic.png" 
+           alt="Kaldi Coffee Story" class="img-fluid rounded shadow">
+    </div>
+
+    <!-- Text -->
+    <div class="pioneer-text w-100 w-lg-50">
+      <h2 class="fw-bold mb-3">Pioneer for Change</h2>
+      <p>
+        According to history, Kaldi – a native herdsman – noticed one of his goats behaving unusually after eating the berries of a particular coffee shrub. Curious, he shared his observation with a local monastery, where monks discovered the energizing properties of coffee. Over time, this practice spread from the monastery to communities and eventually across the world.
+      </p>
+      <p>
+        At <strong>AMG Coffee Export</strong>, we embrace this spirit of discovery and innovation. Just as Kaldi’s curiosity changed the course of history, our commitment to quality, sustainability, and excellence drives us to redefine the standards of coffee export. We are pioneers in delivering premium, fully roasted, and carefully packed Ethiopian coffee to the global market, sharing the legacy, passion, and heritage of Ethiopia with coffee lovers everywhere.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="mission-vision-section py-5" style="background-color: #1a2a33; color: white;">
+  <div class="container d-flex flex-column flex-lg-row align-items-start gap-5">
+
+    <!-- Mission -->
+    <div class="mission w-100 w-lg-50 p-4" style="background-color: #121d23; border-radius: 10px;">
+      <h3 class="fw-bold mb-3" style="color: #ffc107;">Our Mission</h3>
+      <p>
+        To exceed customer expectations by providing <strong>premium roasted and packed Ethiopian coffee</strong>, 
+        while ensuring fair pricing for both producers and customers. 
+        We achieve this through our extensive expertise in coffee roasting, packaging, and the implementation management systems.
+      </p>
+    </div>
+
+    <!-- Vision -->
+    <div class="vision w-100 w-lg-50 p-4" style="background-color: #121d23; border-radius: 10px;">
+      <h3 class="fw-bold mb-3" style="color: #ffc107;">Our Vision</h3>
+      <p>
+        To be the <strong>most trusted and reputable provider of Ethiopian roasted coffee</strong> in Africa and worldwide, 
+        and the preferred partner for employees, clients, business partners, and investors, 
+        by upholding excellence, sustainability, and authenticity in every cup.
+      </p>
+    </div>
+    
+
+  </div>
+  
+</section>
+<footer class="footer-section text-white pt-5 pb-4" style="background: linear-gradient(135deg, #121d23, #1a2a33);">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Company Info -->
+      <div class="col-md-3 mb-4">
+        <h4 class="fw-bold mb-3">AMG Coffee Export</h4>
+        <p>
+          Delivering premium, fully roasted, and packed Ethiopian coffee worldwide. 
+          ISO 9001:2015 Certified Exporter.
+        </p>
+        <p class="small">Addis Ababa, Ethiopia</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="/" class="footer-link">Home</a></li>
+          <li><a href="{% url 'about' %}" class="footer-link">About</a></li>
+          <li><a href="{% url 'products' %}" class="footer-link">Products</a></li>
+          <li><a href="{% url 'contact' %}" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Coffee Culture / Info -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Our Coffee Culture</h5>
+        <p class="small">
+          Premium Ethiopian coffee with tradition, sustainability, and excellence in every cup.
+        </p>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Subscribe</h5>
+        <form>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <hr class="bg-secondary">
+
+    <!-- Social Icons -->
+    <div class="d-flex justify-content-center mb-3">
+      <a href="#" class="social-icon me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="social-icon me-3"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="social-icon me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center small">
+      &copy; 2026 AMG Coffee Export. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+ 
+</body>
+</html>
